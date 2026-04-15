@@ -1,0 +1,20 @@
+@import url("components/container.css");
+@import url('https://fonts.googleapis.com/css2?family=DynaPuff:wdth,wght@97.5,400..700&family=Lora:ital,wght@0,400..700;1,400..700&family=Patrick+Hand&display=swap');
+@import url("components/avatar.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/card.css");
+
+body {
+	font-family: 'Lora', serif;
+	font-size: 18px;
+	margin: 0px;	
+}
+h1, h2, h3 {
+	font-family: "Patrick Hand", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+a {
+	text-decoration: none;
+}
